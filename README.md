@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <sub>† &nbsp; Ingeniería de Software · ULEAM · Backend &amp; Sistemas Linux &nbsp; †</sub>
+  <sub>Ingeniería de Software · ULEAM · Backend &amp; Sistemas Linux</sub>
 </p>
 
 <div align="center">
@@ -14,7 +14,7 @@
   <img src="assets/divider.svg" alt="" width="86%" />
 </div>
 
-<h3 align="center">❖ Stack Tecnológico ❖</h3>
+<h3 align="center">Stack Tecnológico</h3>
 
 <div align="center">
 
@@ -42,7 +42,7 @@
   <img src="assets/divider.svg" alt="" width="86%" />
 </div>
 
-<h3 align="center">❖ Actividad en GitHub ❖</h3>
+<h3 align="center">Actividad en GitHub</h3>
 
 <p align="center">
   <img src="https://github-readme-streak-stats.herokuapp.com/?user=BryanArteaga&background=07040d&border=7e22ce&stroke=581c87&ring=a855f7&fire=c084fc&currStreakNum=faf5ff&sideNums=e9d5ff&currStreakLabel=c084fc&sideLabels=a855f7&dates=9333ea" alt="BryanArteaga Streak" />
@@ -54,5 +54,5 @@
 
 <div align="center">
   <img src="assets/divider.svg" alt="" width="86%" />
-  <sub>† Bryan Arteaga · Backend &amp; Linux †</sub>
+  <sub>Bryan Arteaga · Backend &amp; Linux</sub>
 </div>
