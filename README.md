@@ -6,7 +6,7 @@
   <tr>
     <td width="62%" valign="middle">
       <p>
-        Soy estudiante de Ingeniería en Software en la ULEAM (Ecuador). Me enfoco en desarrollo backend, APIs REST y bases de datos, y en mi tiempo libre construyo herramientas y mi propio entorno en Void Linux con Niri.
+        Soy estudiante de Ingeniería en Software en la ULEAM. Me enfoco en desarrollo backend, APIs REST y bases de datos, y en mi tiempo libre construyo herramientas y mi propio entorno en Void Linux con Niri.
       </p>
       <p>
         Diseñar el dominio → Escribir el backend → Probar → Desplegar
