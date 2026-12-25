@@ -20,28 +20,33 @@
 
 ## Stack
 
-**Backend**
-
-![PHP](https://img.shields.io/badge/PHP-392344?style=flat-square&logo=php&logoColor=D9CDDD)
-![Laravel](https://img.shields.io/badge/Laravel-5A3D68?style=flat-square&logo=laravel&logoColor=D9CDDD)
-![Node.js](https://img.shields.io/badge/Node.js-392344?style=flat-square&logo=nodedotjs&logoColor=D9CDDD)
-![Express](https://img.shields.io/badge/Express-5A3D68?style=flat-square&logo=express&logoColor=D9CDDD)
-![Python](https://img.shields.io/badge/Python-392344?style=flat-square&logo=python&logoColor=D9CDDD)
-![Django REST](https://img.shields.io/badge/Django%20REST-5A3D68?style=flat-square&logo=django&logoColor=D9CDDD)
-![Rust](https://img.shields.io/badge/Rust-765780?style=flat-square&logo=rust&logoColor=D9CDDD)
-
-**Datos**
-
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5A3D68?style=flat-square&logo=postgresql&logoColor=D9CDDD)
-![MySQL](https://img.shields.io/badge/MySQL-392344?style=flat-square&logo=mysql&logoColor=D9CDDD)
-![SQLite](https://img.shields.io/badge/SQLite-765780?style=flat-square&logo=sqlite&logoColor=D9CDDD)
-
-**Sistemas y complemento**
-
-![Void Linux](https://img.shields.io/badge/Void%20Linux-392344?style=flat-square&logo=linux&logoColor=D9CDDD)
-![Niri](https://img.shields.io/badge/Niri-5A3D68?style=flat-square&logo=wayland&logoColor=D9CDDD)
-![Docker](https://img.shields.io/badge/Docker-765780?style=flat-square&logo=docker&logoColor=D9CDDD)
-![TypeScript](https://img.shields.io/badge/TypeScript-392344?style=flat-square&logo=typescript&logoColor=D9CDDD)
+<table width="100%">
+  <tr>
+    <td width="34%" valign="top">
+      <strong>Backend</strong><br /><br />
+      <img src="https://img.shields.io/badge/PHP-392344?style=flat-square&logo=php&logoColor=D9CDDD" alt="PHP" />
+      <img src="https://img.shields.io/badge/Laravel-5A3D68?style=flat-square&logo=laravel&logoColor=D9CDDD" alt="Laravel" />
+      <img src="https://img.shields.io/badge/Node.js-392344?style=flat-square&logo=nodedotjs&logoColor=D9CDDD" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-5A3D68?style=flat-square&logo=express&logoColor=D9CDDD" alt="Express" />
+      <img src="https://img.shields.io/badge/Python-392344?style=flat-square&logo=python&logoColor=D9CDDD" alt="Python" />
+      <img src="https://img.shields.io/badge/Django%20REST-5A3D68?style=flat-square&logo=django&logoColor=D9CDDD" alt="Django REST" />
+      <img src="https://img.shields.io/badge/Rust-765780?style=flat-square&logo=rust&logoColor=D9CDDD" alt="Rust" />
+    </td>
+    <td width="33%" valign="top">
+      <strong>Datos</strong><br /><br />
+      <img src="https://img.shields.io/badge/PostgreSQL-5A3D68?style=flat-square&logo=postgresql&logoColor=D9CDDD" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-392344?style=flat-square&logo=mysql&logoColor=D9CDDD" alt="MySQL" />
+      <img src="https://img.shields.io/badge/SQLite-765780?style=flat-square&logo=sqlite&logoColor=D9CDDD" alt="SQLite" />
+    </td>
+    <td width="33%" valign="top">
+      <strong>Sistemas y complemento</strong><br /><br />
+      <img src="https://img.shields.io/badge/Void%20Linux-392344?style=flat-square&logo=linux&logoColor=D9CDDD" alt="Void Linux" />
+      <img src="https://img.shields.io/badge/Niri-5A3D68?style=flat-square&logo=wayland&logoColor=D9CDDD" alt="Niri" />
+      <img src="https://img.shields.io/badge/Docker-765780?style=flat-square&logo=docker&logoColor=D9CDDD" alt="Docker" />
+      <img src="https://img.shields.io/badge/TypeScript-392344?style=flat-square&logo=typescript&logoColor=D9CDDD" alt="TypeScript" />
+    </td>
+  </tr>
+</table>
 
 ## Actividad
 
