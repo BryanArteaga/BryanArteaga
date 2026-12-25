@@ -1,28 +1,28 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="1200" height="36" fill="none" role="presentation">
   <defs>
     <linearGradient id="leftFade" x1="0" y1="0" x2="560" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
-      <stop offset="0.72" stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#e11d48" stop-opacity="0.8"/>
+      <stop offset="0" stop-color="#6d28d9" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#9333ea" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0.9"/>
     </linearGradient>
     <linearGradient id="rightFade" x1="1200" y1="0" x2="640" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#a855f7" stop-opacity="0"/>
-      <stop offset="0.72" stop-color="#8b5cf6" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#e11d48" stop-opacity="0.8"/>
+      <stop offset="0" stop-color="#6d28d9" stop-opacity="0"/>
+      <stop offset="0.72" stop-color="#9333ea" stop-opacity="0.6"/>
+      <stop offset="1" stop-color="#c084fc" stop-opacity="0.9"/>
     </linearGradient>
   </defs>
   <line x1="0" y1="18" x2="552" y2="18" stroke="url(#leftFade)" stroke-width="1.25"/>
   <line x1="1200" y1="18" x2="648" y2="18" stroke="url(#rightFade)" stroke-width="1.25"/>
   <!-- pointed gothic pendant -->
   <path d="M600 2 C606 10 612 15 612 18 C612 21 606 26 600 34 C594 26 588 21 588 18 C588 15 594 10 600 2 Z"
-        stroke="#e879f9" stroke-opacity="0.85" stroke-width="1.25"/>
+        stroke="#d8b4fe" stroke-opacity="0.9" stroke-width="1.25"/>
   <path d="M600 11 C603 15 606 17 606 18 C606 19 603 21 600 25 C597 21 594 19 594 18 C594 17 597 15 600 11 Z"
-        fill="#e11d48" fill-opacity="0.65"/>
+        fill="#9333ea" fill-opacity="0.85"/>
   <!-- flanking diamonds and circuit nodes -->
-  <path d="M568 18 L574 12 L580 18 L574 24 Z" stroke="#fb7185" stroke-opacity="0.65" stroke-width="1.15"/>
-  <path d="M632 18 L626 12 L620 18 L626 24 Z" stroke="#fb7185" stroke-opacity="0.65" stroke-width="1.15"/>
-  <circle cx="556" cy="18" r="2.2" fill="#c084fc" fill-opacity="0.82"/>
-  <circle cx="644" cy="18" r="2.2" fill="#c084fc" fill-opacity="0.82"/>
-  <circle cx="522" cy="18" r="1.6" fill="#a855f7" fill-opacity="0.58"/>
-  <circle cx="678" cy="18" r="1.6" fill="#a855f7" fill-opacity="0.58"/>
+  <path d="M568 18 L574 12 L580 18 L574 24 Z" stroke="#a855f7" stroke-opacity="0.75" stroke-width="1.15"/>
+  <path d="M632 18 L626 12 L620 18 L626 24 Z" stroke="#a855f7" stroke-opacity="0.75" stroke-width="1.15"/>
+  <circle cx="556" cy="18" r="2.2" fill="#c084fc" fill-opacity="0.88"/>
+  <circle cx="644" cy="18" r="2.2" fill="#c084fc" fill-opacity="0.88"/>
+  <circle cx="522" cy="18" r="1.6" fill="#7e22ce" fill-opacity="0.68"/>
+  <circle cx="678" cy="18" r="1.6" fill="#7e22ce" fill-opacity="0.68"/>
 </svg>

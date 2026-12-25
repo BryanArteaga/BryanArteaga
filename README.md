@@ -1,52 +1,88 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Bryan Arteaga, estudiante de Software en la ULEAM, enfoque backend" width="100%" />
+  <img src="assets/banner.svg" alt="Bryan Arteaga — Backend Developer &amp; Software @ ULEAM" width="100%" />
 </div>
 
-## Sobre mí
-
-Estudio Software en la ULEAM y me enfoco en backend. Me gusta diseñar APIs, modelar bases de datos y dejar servicios ordenados: autenticación, reglas de negocio, validaciones, pruebas y despliegue. El frontend lo toco cuando el proyecto lo pide, pero donde más cómodo estoy es del lado del servidor.
-
-En este perfil están los proyectos que he ido armando entre la universidad y práctica propia. Cada uno tiene su README con la instalación, las decisiones técnicas y cómo probarlo.
+<h3 align="center">† Backend Developer · Software @ ULEAM · Void Linux †</h3>
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="82%" />
+
+```text
+           /\  *   _..._   *  /\
+    *     /  \    /  _  \    /  \     *
+         / /\ \   | / \ |   / /\ \
+   /\   / /  \ \   \___/   / /  \ \  /\
+  /  \ / / ++ \ \   ___   / / ++ \ \/  \
+ / /\ \ /______\ \_|   |_/ /______\ \/\ \
+/_/___\__| || |__|_  +  _|__| || |__/___\_\
+  |  |   | || |    |___|    | || |   |  |
+  |__|___|____|____|___|____|____|___|__|
+```
+
 </div>
-
-## Proyectos
-
-| Proyecto | Enfoque | Stack |
-| --- | --- | --- |
-| **[BOOKSHARE](https://github.com/BryanArteaga/BOOKSHARE)** | Plataforma de intercambio y préstamo de libros entre estudiantes de la ULEAM. API con autenticación, publicaciones, intercambios, notificaciones y pruebas de integración. | Express · PostgreSQL · Supabase · Docker |
-| **[DocControl](https://github.com/BryanArteaga/Project_doc)** | Backend para gestión de pacientes: API REST con activación de cuentas, datos clínicos y seguimiento de ejercicios. Lo consumen el panel clínico y la app Android. | Node.js · Express · Prisma · PostgreSQL |
-| **[Validador ULEAM Docs](https://github.com/BryanArteaga/Validador-uleam-docs)** | API en Django REST para validar PDFs contra estándares CAC con OCR, visión por computadora y reglas heurísticas. | Django REST · PostgreSQL · OpenCV |
-| **[Docare](https://github.com/BryanArteaga/Docare)** | API en Laravel con Sanctum para usuarios, enfermedades, ejercicios, consejos y registros de salud. | Laravel · Sanctum · SQLite/MySQL |
-| **[El Legado Olímpico](https://github.com/BryanArteaga/olympic-storytelling)** | Historia de 128 años de Juegos Olímpicos en gráficos interactivos, con datos procesados en Python y narración en audio. | Next.js · Plotly · Python |
-| **[shell_propio](https://github.com/BryanArteaga/shell_propio)** | Shell de escritorio para Void Linux con Niri y Quickshell. | Quickshell · QML · Rust |
-| **[Pórtico](https://github.com/BryanArteaga/Project_Portico)** | Prototipo para usar una tablet Android por USB como monitor táctil en Void Linux. | Rust · Android · Niri |
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="82%" />
+  <img src="assets/divider.svg" alt="" width="86%" />
 </div>
 
-## Stack con el que trabajo
+### † Sobre mí
 
-| Área | Herramientas |
-| --- | --- |
-| Backend | PHP/Laravel, Node.js/Express, Python/Django REST, APIs REST, JWT y Sanctum |
-| Datos | PostgreSQL, MySQL, SQLite, Prisma y Supabase |
-| Infraestructura | Docker, GitHub Actions, Git y Linux |
-| Frontend cuando hace falta | TypeScript, React, Next.js y Tailwind CSS |
-| Explorando | Rust, Quickshell y Niri |
+Estudiante de Software en la **ULEAM**, enfocado en **desarrollo backend** y sistemas Linux.
+
+- 🦇 **Construyendo:** APIs REST, modelado de datos y servicios limpios.
+- 🕸️ **Explorando:** Rust, arquitectura de sistemas y mi propio entorno en **Void Linux + Niri**.
+- ⚔️ **Enfoque:** Backend, autenticación, validaciones, Docker y pruebas.
+- † **Filosofía:** `Diseñar el dominio ➔ Escribir el backend ➔ Probar ➔ Desplegar`
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="82%" />
+  <img src="assets/divider.svg" alt="" width="86%" />
 </div>
 
-## Cómo encaro los proyectos
+### † Tech & Tools
 
-Antes de escribir endpoints intento tener claro el modelo de datos y las reglas del dominio. Después cuido la parte que no se ve: validaciones, manejo de errores, pruebas, CI y documentación para que otra persona pueda levantar el proyecto sin adivinar.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4>Backend &amp; Lenguajes</h4>
+      <img src="https://img.shields.io/badge/PHP-7e22ce?style=for-the-badge&logo=php&logoColor=f3e8ff" alt="PHP" />
+      <img src="https://img.shields.io/badge/Laravel-9333ea?style=for-the-badge&logo=laravel&logoColor=f3e8ff" alt="Laravel" />
+      <img src="https://img.shields.io/badge/Node.js-6d28d9?style=for-the-badge&logo=nodedotjs&logoColor=f3e8ff" alt="Node.js" />
+      <img src="https://img.shields.io/badge/Express-581c87?style=for-the-badge&logo=express&logoColor=f3e8ff" alt="Express" />
+      <img src="https://img.shields.io/badge/Python-7e22ce?style=for-the-badge&logo=python&logoColor=f3e8ff" alt="Python" />
+      <img src="https://img.shields.io/badge/Django%20REST-9333ea?style=for-the-badge&logo=django&logoColor=f3e8ff" alt="Django REST" />
+      <img src="https://img.shields.io/badge/Rust-6d28d9?style=for-the-badge&logo=rust&logoColor=f3e8ff" alt="Rust" />
+      <img src="https://img.shields.io/badge/TypeScript-581c87?style=for-the-badge&logo=typescript&logoColor=f3e8ff" alt="TypeScript" />
+    </td>
+    <td width="50%" valign="top">
+      <h4>Datos, Linux &amp; Infra</h4>
+      <img src="https://img.shields.io/badge/PostgreSQL-6d28d9?style=for-the-badge&logo=postgresql&logoColor=f3e8ff" alt="PostgreSQL" />
+      <img src="https://img.shields.io/badge/MySQL-7e22ce?style=for-the-badge&logo=mysql&logoColor=f3e8ff" alt="MySQL" />
+      <img src="https://img.shields.io/badge/SQLite-581c87?style=for-the-badge&logo=sqlite&logoColor=f3e8ff" alt="SQLite" />
+      <img src="https://img.shields.io/badge/Prisma-9333ea?style=for-the-badge&logo=prisma&logoColor=f3e8ff" alt="Prisma" />
+      <img src="https://img.shields.io/badge/Supabase-7e22ce?style=for-the-badge&logo=supabase&logoColor=f3e8ff" alt="Supabase" />
+      <img src="https://img.shields.io/badge/Docker-6d28d9?style=for-the-badge&logo=docker&logoColor=f3e8ff" alt="Docker" />
+      <img src="https://img.shields.io/badge/Void%20Linux-581c87?style=for-the-badge&logo=linux&logoColor=f3e8ff" alt="Void Linux" />
+      <img src="https://img.shields.io/badge/GitHub%20Actions-9333ea?style=for-the-badge&logo=githubactions&logoColor=f3e8ff" alt="GitHub Actions" />
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="82%" />
-  <sub>Bryan Arteaga · ULEAM · Backend</sub>
+  <img src="assets/divider.svg" alt="" width="86%" />
 </div>
+
+### † GitHub Analytics
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BryanArteaga&background=07040d&border=7e22ce&stroke=581c87&ring=a855f7&fire=c084fc&currStreakNum=faf5ff&sideNums=e9d5ff&currStreakLabel=c084fc&sideLabels=a855f7&dates=9333ea" alt="BryanArteaga Streak" />
+</p>
+
+<div align="center">
+  <img src="assets/divider.svg" alt="" width="86%" />
+</div>
+
+### † Quick Profile Badges
+
+<p align="center">
+  <img src="https://img.shields.io/github/followers/BryanArteaga?label=Followers&style=for-the-badge&color=7e22ce&labelColor=0e061b" alt="Followers" />
+  <img src="https://img.shields.io/github/stars/BryanArteaga?label=Total%20Stars&style=for-the-badge&color=9333ea&labelColor=0e061b" alt="Total Stars" />
+</p>
