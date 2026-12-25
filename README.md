@@ -40,8 +40,6 @@
     </td>
     <td width="33%" valign="top">
       <strong>Sistemas y complemento</strong><br /><br />
-      <img src="https://img.shields.io/badge/Void%20Linux-392344?style=flat-square&logo=linux&logoColor=D9CDDD" alt="Void Linux" />
-      <img src="https://img.shields.io/badge/Niri-5A3D68?style=flat-square&logo=wayland&logoColor=D9CDDD" alt="Niri" />
       <img src="https://img.shields.io/badge/Docker-765780?style=flat-square&logo=docker&logoColor=D9CDDD" alt="Docker" />
       <img src="https://img.shields.io/badge/TypeScript-392344?style=flat-square&logo=typescript&logoColor=D9CDDD" alt="TypeScript" />
     </td>
