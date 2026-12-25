@@ -54,5 +54,7 @@
 
 <div align="center">
   <img src="assets/divider.svg" alt="" width="86%" />
-  <sub>Bryan Arteaga · Backend &amp; Linux</sub>
+  <sub>
+    Bryan Arteaga · Backend &amp; Linux
+  </sub>
 </div>
