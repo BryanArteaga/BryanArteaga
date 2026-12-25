@@ -1,5 +1,4 @@
-<!-- Puedes reemplazar assets/banner.svg por tu banner.gif cuando lo tengas -->
-![Bryan Arteaga](assets/banner.svg)
+![Bryan Arteaga](assets/header.svg)
 
 # Bryan Arteaga
 
@@ -21,7 +20,28 @@
 
 ## Stack
 
-PHP · Laravel · Node.js · Express · Python · Django REST · Rust · TypeScript · PostgreSQL · MySQL · SQLite · Docker · Void Linux · Niri
+**Backend**
+
+![PHP](https://img.shields.io/badge/PHP-392344?style=flat-square&logo=php&logoColor=D9CDDD)
+![Laravel](https://img.shields.io/badge/Laravel-5A3D68?style=flat-square&logo=laravel&logoColor=D9CDDD)
+![Node.js](https://img.shields.io/badge/Node.js-392344?style=flat-square&logo=nodedotjs&logoColor=D9CDDD)
+![Express](https://img.shields.io/badge/Express-5A3D68?style=flat-square&logo=express&logoColor=D9CDDD)
+![Python](https://img.shields.io/badge/Python-392344?style=flat-square&logo=python&logoColor=D9CDDD)
+![Django REST](https://img.shields.io/badge/Django%20REST-5A3D68?style=flat-square&logo=django&logoColor=D9CDDD)
+![Rust](https://img.shields.io/badge/Rust-765780?style=flat-square&logo=rust&logoColor=D9CDDD)
+
+**Datos**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-5A3D68?style=flat-square&logo=postgresql&logoColor=D9CDDD)
+![MySQL](https://img.shields.io/badge/MySQL-392344?style=flat-square&logo=mysql&logoColor=D9CDDD)
+![SQLite](https://img.shields.io/badge/SQLite-765780?style=flat-square&logo=sqlite&logoColor=D9CDDD)
+
+**Sistemas y complemento**
+
+![Void Linux](https://img.shields.io/badge/Void%20Linux-392344?style=flat-square&logo=linux&logoColor=D9CDDD)
+![Niri](https://img.shields.io/badge/Niri-5A3D68?style=flat-square&logo=wayland&logoColor=D9CDDD)
+![Docker](https://img.shields.io/badge/Docker-765780?style=flat-square&logo=docker&logoColor=D9CDDD)
+![TypeScript](https://img.shields.io/badge/TypeScript-392344?style=flat-square&logo=typescript&logoColor=D9CDDD)
 
 ## Actividad
 
