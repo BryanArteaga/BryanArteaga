@@ -1,60 +1,70 @@
 <div align="center">
-  <img src="assets/banner.svg" alt="Bryan Arteaga — Backend Developer &amp; Software @ ULEAM" width="100%" />
+  <img src="assets/banner.svg" alt="Bryan Arteaga — Backend, Arquitectura y Sistemas Linux" width="100%" />
 </div>
 
-<p align="center">
-  <sub>Ingeniería de Software · ULEAM · Backend &amp; Sistemas Linux</sub>
-</p>
+<br />
+
+<table width="100%">
+  <tr>
+    <td width="34%" valign="top">
+      <p align="center">
+        <img src="assets/monogram.svg" alt="Monograma BA" width="96" />
+      </p>
+      <p>
+        <code>IDENT</code> &nbsp; Bryan Arteaga<br />
+        <code>INST</code> &nbsp;&nbsp; ULEAM, Ecuador<br />
+        <code>FOCO</code> &nbsp;&nbsp; Backend &amp; Sistemas<br />
+        <code>HOST</code> &nbsp;&nbsp; Void Linux · Niri
+      </p>
+    </td>
+    <td width="66%" valign="top">
+      <h3>Archivo personal</h3>
+      <p>
+        Estudiante de Ingeniería en Software en la <strong>ULEAM, Ecuador</strong>, enfocado en desarrollo backend, diseño de APIs REST, modelado de datos y arquitectura de software.
+      </p>
+      <p>
+        En paralelo trabajo en entornos Linux minimalistas e infraestructura personal: <strong>Void Linux</strong>, <strong>Niri</strong>, <strong>Quickshell</strong>, <strong>Rust</strong> y contenedores con <strong>Docker</strong>.
+      </p>
+      <pre><code>core_backend   :: PHP (Laravel) · Node.js (Express) · Python (Django REST)
+data_layer     :: PostgreSQL · MySQL · SQLite
+systems_infra  :: Void Linux · Niri · Quickshell · Rust · Docker · GitHub Actions
+secondary_ui   :: TypeScript · React · Next.js</code></pre>
+    </td>
+  </tr>
+</table>
 
 <div align="center">
-  <img src="assets/profile-card.svg" alt="Bryan Arteaga — Backend y Sistemas Linux" width="94%" />
+  <img src="assets/divider.svg" alt="" width="92%" />
 </div>
 
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="86%" />
-</div>
+### Expedientes principales · Sistemas y entorno
 
-<h3 align="center">Stack Tecnológico</h3>
+<table width="100%">
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BryanArteaga/Project_Portico">
+        <img src="assets/dossier-portico.svg" alt="Expediente ARC-01: Project_Portico" width="100%" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/BryanArteaga/shell_propio">
+        <img src="assets/dossier-shell.svg" alt="Expediente ARC-02: shell_propio" width="100%" />
+      </a>
+    </td>
+  </tr>
+</table>
 
-<div align="center">
+<br />
 
-![PHP](https://img.shields.io/badge/PHP-7e22ce?style=for-the-badge&logo=php&logoColor=f3e8ff)
-![Laravel](https://img.shields.io/badge/Laravel-9333ea?style=for-the-badge&logo=laravel&logoColor=f3e8ff)
-![Node.js](https://img.shields.io/badge/Node.js-6d28d9?style=for-the-badge&logo=nodedotjs&logoColor=f3e8ff)
-![Express](https://img.shields.io/badge/Express-581c87?style=for-the-badge&logo=express&logoColor=f3e8ff)
-![Python](https://img.shields.io/badge/Python-7e22ce?style=for-the-badge&logo=python&logoColor=f3e8ff)
-![Django REST](https://img.shields.io/badge/Django%20REST-9333ea?style=for-the-badge&logo=django&logoColor=f3e8ff)
-![Rust](https://img.shields.io/badge/Rust-6d28d9?style=for-the-badge&logo=rust&logoColor=f3e8ff)
-![TypeScript](https://img.shields.io/badge/TypeScript-581c87?style=for-the-badge&logo=typescript&logoColor=f3e8ff)
+### Índice de archivo · Backend, validación y datos
 
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-6d28d9?style=for-the-badge&logo=postgresql&logoColor=f3e8ff)
-![MySQL](https://img.shields.io/badge/MySQL-7e22ce?style=for-the-badge&logo=mysql&logoColor=f3e8ff)
-![SQLite](https://img.shields.io/badge/SQLite-581c87?style=for-the-badge&logo=sqlite&logoColor=f3e8ff)
-![Prisma](https://img.shields.io/badge/Prisma-9333ea?style=for-the-badge&logo=prisma&logoColor=f3e8ff)
-![Supabase](https://img.shields.io/badge/Supabase-7e22ce?style=for-the-badge&logo=supabase&logoColor=f3e8ff)
-![Docker](https://img.shields.io/badge/Docker-6d28d9?style=for-the-badge&logo=docker&logoColor=f3e8ff)
-![Void Linux](https://img.shields.io/badge/Void%20Linux-581c87?style=for-the-badge&logo=linux&logoColor=f3e8ff)
-![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-9333ea?style=for-the-badge&logo=githubactions&logoColor=f3e8ff)
-
-</div>
-
-<div align="center">
-  <img src="assets/divider.svg" alt="" width="86%" />
-</div>
-
-<h3 align="center">Actividad en GitHub</h3>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=BryanArteaga&background=07040d&border=7e22ce&stroke=581c87&ring=a855f7&fire=c084fc&currStreakNum=faf5ff&sideNums=e9d5ff&currStreakLabel=c084fc&sideLabels=a855f7&dates=9333ea" alt="BryanArteaga Streak" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=BryanArteaga&bg_color=07040d&color=c084fc&line=9333ea&point=f3e8ff&area=true&area_color=581c87&title_color=e9d5ff&custom_title=Contribuciones%20Recientes&hide_border=false&radius=8" alt="Actividad reciente" width="94%" />
-</p>
+| Expediente | Proyecto | Síntesis técnica | Stack principal |
+| :--- | :--- | :--- | :--- |
+| `ARC-03` | **[BOOKSHARE](https://github.com/BryanArteaga/BOOKSHARE)** | Plataforma de intercambio y préstamo de libros para estudiantes de la ULEAM con verificación académica, chat en tiempo real y pruebas de integración. | `Node.js` · `Express` · `PostgreSQL` · `Docker` · `React` |
+| `ARC-04` | **[Validador-uleam-docs](https://github.com/BryanArteaga/Validador-uleam-docs)** | Sistema institucional desacoplado para validar PDFs contra estándares CAC mediante OCR, visión por computadora y reglas heurísticas. | `Django REST` · `OpenCV` · `RapidOCR` · `PyMuPDF` · `Next.js` |
+| `ARC-05` | **[olympic-storytelling](https://github.com/BryanArteaga/olympic-storytelling)** | Narrativa visual sobre 128 años de Juegos Olímpicos modernos con procesamiento de datos en Python, gráficos interactivos y narración en audio. | `Python` · `Next.js` · `TypeScript` · `Plotly` |
 
 <div align="center">
-  <img src="assets/divider.svg" alt="" width="86%" />
-  <sub>
-    Bryan Arteaga · Backend &amp; Linux
-  </sub>
+  <img src="assets/divider.svg" alt="" width="92%" />
+  <sub>BA · ULEAM, Ecuador · Backend, Arquitectura y Sistemas Linux</sub>
 </div>

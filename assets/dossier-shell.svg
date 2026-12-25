@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 210" width="540" height="210" role="img" aria-labelledby="s-title s-desc">
+  <title id="s-title">Expediente ARC-02: shell_propio</title>
+  <desc id="s-desc">Shell de escritorio personal para Void Linux y Niri construida con Quickshell, QML y Rust.</desc>
+  <defs>
+    <linearGradient id="sBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#09070C"/>
+      <stop offset="1" stop-color="#160E1D"/>
+    </linearGradient>
+  </defs>
+  <rect x="1" y="1" width="538" height="208" fill="url(#sBg)" stroke="#392344" stroke-width="1.2"/>
+  <path d="M1 18 V1 H18 M522 1 H539 V18 M1 192 V209 H18 M522 209 H539 V192" fill="none" stroke="#765780" stroke-width="1"/>
+
+  <!-- Top Dossier Bar -->
+  <text x="24" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#765780" letter-spacing="1.8">DOSSIER // ARC-02</text>
+  <text x="516" y="30" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="10.5" fill="#B7A0C3" letter-spacing="1.5">PRIORIDAD · ENTORNO</text>
+  <line x1="24" y1="42" x2="516" y2="42" stroke="#392344" stroke-width="0.9"/>
+
+  <!-- Gothic Lancet Icon -->
+  <g transform="translate(494, 84)" fill="none" stroke="#765780" stroke-opacity="0.55">
+    <path d="M-14 26 V-4 C-14 -14 -7 -22 0 -28 C7 -22 14 -14 14 -4 V26 Z" stroke-width="1"/>
+    <path d="M0 -8 L6 0 L0 8 L-6 0 Z" stroke="#B7A0C3" stroke-opacity="0.7" stroke-width="0.9"/>
+  </g>
+
+  <!-- Title -->
+  <text x="24" y="78" font-family="Georgia, 'Times New Roman', serif" font-size="26" fill="#D9CDDD" letter-spacing="0.8">shell_propio</text>
+
+  <!-- Description -->
+  <text x="24" y="110" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B7A0C3">Shell de escritorio personal para Void Linux + Niri: interfaz</text>
+  <text x="24" y="130" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="13" fill="#B7A0C3">en Quickshell/QML y servicios nativos en Rust.</text>
+
+  <!-- Footer Metadata -->
+  <line x1="24" y1="158" x2="516" y2="158" stroke="#392344" stroke-opacity="0.7" stroke-width="0.8"/>
+  <text x="24" y="182" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#D9CDDD">Quickshell · QML · Rust · Niri</text>
+  <text x="516" y="182" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#765780">github.com/BryanArteaga/shell_propio</text>
+</svg>
