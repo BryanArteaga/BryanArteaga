@@ -1,91 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" role="img" aria-labelledby="title desc">
-  <title id="title">Bryan Arteaga — Backend, Arquitectura y Sistemas Linux</title>
-  <desc id="desc">Banner editorial oscuro con arquitectura gótica abstracta en tonos obsidiana, ciruela y lavanda apagado.</desc>
-  <defs>
-    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#09070C"/>
-      <stop offset="0.55" stop-color="#120D17"/>
-      <stop offset="1" stop-color="#1B1122"/>
-    </linearGradient>
-    <radialGradient id="ambient" cx="50%" cy="44%" r="55%">
-      <stop offset="0" stop-color="#392344" stop-opacity="0.42"/>
-      <stop offset="0.6" stop-color="#1B1122" stop-opacity="0.18"/>
-      <stop offset="1" stop-color="#09070C" stop-opacity="0"/>
-    </radialGradient>
-    <linearGradient id="ruleGrad" x1="280" y1="0" x2="1000" y2="0" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#765780" stop-opacity="0"/>
-      <stop offset="0.25" stop-color="#765780" stop-opacity="0.55"/>
-      <stop offset="0.5" stop-color="#B7A0C3" stop-opacity="0.85"/>
-      <stop offset="0.75" stop-color="#765780" stop-opacity="0.55"/>
-      <stop offset="1" stop-color="#765780" stop-opacity="0"/>
-    </linearGradient>
-    <pattern id="editorialGrid" width="48" height="48" patternUnits="userSpaceOnUse">
-      <path d="M48 0 H0 V48" fill="none" stroke="#765780" stroke-opacity="0.06" stroke-width="1"/>
-    </pattern>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 240" width="1200" height="240" role="img" aria-label="Bryan Arteaga">
+  <rect width="1200" height="240" fill="#09070C"/>
+  <rect x="16" y="16" width="1168" height="208" fill="none" stroke="#392344" stroke-width="1"/>
 
-  <!-- Base -->
-  <rect width="1280" height="340" fill="url(#bg)"/>
-  <rect width="1280" height="340" fill="url(#editorialGrid)"/>
-  <rect width="1280" height="340" fill="url(#ambient)"/>
+  <!-- Subtle pointed gothic arch -->
+  <path d="M510 224 V110 C510 68 552 38 600 22 C648 38 690 68 690 110 V224" fill="none" stroke="#392344" stroke-width="1.2"/>
+  <path d="M530 224 V114 C530 80 562 54 600 40 C638 54 670 80 670 114 V224" fill="none" stroke="#392344" stroke-opacity="0.45" stroke-width="0.8"/>
 
-  <!-- Outer editorial frame -->
-  <rect x="18" y="18" width="1244" height="304" fill="none" stroke="#392344" stroke-width="1"/>
-  <rect x="24" y="24" width="1232" height="292" fill="none" stroke="#765780" stroke-opacity="0.28" stroke-width="0.75"/>
-
-  <!-- Corner registration marks -->
-  <g stroke="#B7A0C3" stroke-opacity="0.45" stroke-width="1" fill="none">
-    <path d="M18 42 V18 H42"/>
-    <path d="M1238 18 H1262 V42"/>
-    <path d="M18 298 V322 H42"/>
-    <path d="M1238 322 H1262 V298"/>
-  </g>
-
-  <!-- Left Abstract Lancet Arch -->
-  <g fill="none" stroke="#765780" stroke-opacity="0.32">
-    <path d="M96 316 V154 C96 108 124 72 158 48 C192 72 220 108 220 154 V316" stroke-width="1.2"/>
-    <path d="M112 316 V160 C112 120 134 90 158 70 C182 90 204 120 204 160 V316" stroke-width="0.8" stroke-opacity="0.5"/>
-    <line x1="158" y1="70" x2="158" y2="316" stroke-width="0.7" stroke-opacity="0.35"/>
-    <circle cx="158" cy="134" r="16" stroke="#B7A0C3" stroke-opacity="0.35" stroke-width="0.9"/>
-    <path d="M158 118 L164 134 L158 150 L152 134 Z" stroke="#B7A0C3" stroke-opacity="0.45" stroke-width="0.8"/>
-  </g>
-
-  <!-- Right Abstract Lancet Arch -->
-  <g fill="none" stroke="#765780" stroke-opacity="0.32">
-    <path d="M1060 316 V154 C1060 108 1088 72 1122 48 C1156 72 1184 108 1184 154 V316" stroke-width="1.2"/>
-    <path d="M1076 316 V160 C1076 120 1098 90 1122 70 C1146 90 1168 120 1168 160 V316" stroke-width="0.8" stroke-opacity="0.5"/>
-    <line x1="1122" y1="70" x2="1122" y2="316" stroke-width="0.7" stroke-opacity="0.35"/>
-    <circle cx="1122" cy="134" r="16" stroke="#B7A0C3" stroke-opacity="0.35" stroke-width="0.9"/>
-    <path d="M1122 118 L1128 134 L1122 150 L1116 134 Z" stroke="#B7A0C3" stroke-opacity="0.45" stroke-width="0.8"/>
-  </g>
-
-  <!-- Central Abstract Rose Geometry (subtle watermark) -->
-  <g transform="translate(640, 170)" fill="none" stroke="#765780" stroke-opacity="0.16">
-    <circle r="138" stroke-width="1"/>
-    <circle r="118" stroke-width="0.7"/>
-    <circle r="64" stroke-width="0.7"/>
-    <path d="M0 -138 V138 M-138 0 H138" stroke-width="0.6"/>
-    <path d="M-97 -97 L97 97 M97 -97 L-97 97" stroke-width="0.6"/>
-  </g>
-
-  <!-- Top Monospace Archive Metadata -->
-  <text x="44" y="46" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#765780" letter-spacing="2">INDEX // BA-2026</text>
-  <text x="1236" y="46" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11" fill="#765780" letter-spacing="2">VOID LINUX · NIRI · RUST</text>
-
-  <!-- Monogram Seal -->
-  <g transform="translate(640, 74)">
-    <path d="M0 -20 L16 0 L0 20 L-16 0 Z" fill="#120D17" stroke="#765780" stroke-width="1"/>
-    <text x="0" y="4" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="11" fill="#B7A0C3" letter-spacing="1.5">BA</text>
-  </g>
-
-  <!-- Editorial Serif Title -->
-  <text x="640" y="168" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="60" font-weight="normal" fill="#D9CDDD" letter-spacing="4">Bryan Arteaga</text>
-
-  <!-- Hairline Rule -->
-  <line x1="310" y1="194" x2="970" y2="194" stroke="url(#ruleGrad)" stroke-width="1"/>
-  <path d="M640 189 L645 194 L640 199 L635 194 Z" fill="#09070C" stroke="#B7A0C3" stroke-width="1"/>
-
-  <!-- Monospace Subtitle -->
-  <text x="640" y="232" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="13.5" fill="#B7A0C3" letter-spacing="3">BACKEND DEVELOPMENT · SOFTWARE ARCHITECTURE · LINUX</text>
-  <text x="640" y="260" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="11.5" fill="#765780" letter-spacing="2">INGENIERÍA EN SOFTWARE — ULEAM, ECUADOR</text>
+  <!-- Name and minimal subtitle -->
+  <text x="600" y="124" text-anchor="middle" font-family="Georgia, serif" font-size="48" fill="#D9CDDD" letter-spacing="3">Bryan Arteaga</text>
+  <line x1="460" y1="144" x2="740" y2="144" stroke="#392344" stroke-width="1"/>
+  <text x="600" y="172" text-anchor="middle" font-family="monospace" font-size="13" fill="#B7A0C3" letter-spacing="3">backend · linux</text>
 </svg>
