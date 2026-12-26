@@ -1,4 +1,4 @@
-<img src="assets/header.svg" width="100%" alt="Bryan Arteaga — backend, APIs y datos" />
+<img src="assets/header-perfil.svg" width="100%" alt="Bryan Arteaga — backend, APIs y datos" />
 
 # Bryan Arteaga
 
@@ -48,7 +48,7 @@
 
 ## Lenguajes
 
-<img src="assets/langs.svg" width="100%" alt="Lenguajes más usados en repositorios web y backend: TypeScript 50.3 %, JavaScript 15.3 %, Python 10.8 %, CSS 10.1 %, PHP 6.6 % y Blade 6.5 %" />
+<img src="assets/lenguajes.svg" width="100%" alt="Lenguajes más usados en repositorios web y backend: TypeScript 50.3 %, JavaScript 15.3 %, Python 10.8 %, CSS 10.1 %, PHP 6.6 % y Blade 6.5 %" />
 
 ## Actividad
 
