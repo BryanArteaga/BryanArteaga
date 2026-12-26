@@ -47,7 +47,6 @@
 
   <!-- header -->
   <text x="44" y="58" font-family="Georgia, 'Times New Roman', serif" font-size="30" fill="#E9DEEF" letter-spacing="0.3">Lenguajes más usados</text>
-  <text x="916" y="56" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="11" fill="#9B86AE" letter-spacing="1.9">REPOS PÚBLICOS · WEB Y BACKEND</text>
   <line x1="44" y1="80" x2="466" y2="80" stroke="url(#rule)" stroke-width="1"/>
   <line x1="494" y1="80" x2="916" y2="80" stroke="url(#rule)" stroke-width="1"/>
   <path d="M480 72 L488 80 L480 88 L472 80 Z" fill="#09070C" stroke="#B7A0C3" stroke-width="1"/>
@@ -110,9 +109,4 @@
     <rect x="492" y="258" width="424" height="6" rx="3" fill="#1B1122"/>
     <rect x="492" y="258" width="54.73" height="6" rx="3" fill="#C56B7D"/>
   </g>
-
-  <!-- footer -->
-  <line x1="44" y1="272" x2="916" y2="272" stroke="#392344" stroke-width="1" stroke-opacity="0.7"/>
-  <text x="44" y="292" font-family="'Courier New', Courier, monospace" font-size="9.5" fill="#7E6A92" letter-spacing="0.9">DATOS: API DE LENGUAJES DE GITHUB · PESO EN BYTES DE CÓDIGO · 6 REPOS PÚBLICOS</text>
-  <text x="916" y="292" text-anchor="end" font-family="'Courier New', Courier, monospace" font-size="9.5" fill="#7E6A92" letter-spacing="0.9">2.39 MB</text>
 </svg>
