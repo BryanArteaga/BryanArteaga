@@ -17,5 +17,5 @@
 
   <text x="600" y="118" text-anchor="middle" font-family="Georgia, serif" font-size="52" fill="#D9CDDD" letter-spacing="3">Bryan Arteaga</text>
   <line x1="360" y1="142" x2="840" y2="142" stroke="url(#rule)" stroke-width="1"/>
-  <text x="600" y="172" text-anchor="middle" font-family="monospace" font-size="13" fill="#B7A0C3" letter-spacing="3">backend · apis · datos</text>
+  <text x="600" y="172" text-anchor="middle" font-family="monospace" font-size="13" fill="#B7A0C3" letter-spacing="3">· backend · apis ·</text>
 </svg>
